@@ -11,8 +11,7 @@ A window with no title bar, split into a sidebar and a work column. Dividers are
 - **Sidebar**, 268px wide, fixed. From top to bottom: a 46px brand strip, the spaces list (takes the remaining height), a 150px usage block, and a 97px footer with the sidebar controls.
 - **Tab bar**, 42px high, across the top of the work column.
 - **Terminal area**, in the middle of the work column. Panes have square corners, a 2px border, and a 2px accent-coloured border when focused. The pane background is `backgrounds/vault-tec.png`, scaled to cover. Each pane has a 30px header on top, always visible, with close, split and zoom buttons. Terminal text is drawn at 70% opacity so the background shows through.
-- **Side panel**, 368px, hidden until opened, on the right. It resizes between 280px and 900px. It stacks these views: Files, Changes (git graph above, changed files or commit details below), Repos, To-do, Jira and Prompts.
-- **Status bar**, 28px, along the bottom of the work column, with a Pip-Boy style readout (day, date and time).
+- **Side panel**, 368px, hidden until opened, on the right. It resizes between 280px and 900px. It stacks two views: To-do and Prompts.
 
 Font is Share Tech Mono, 16px, weight 400, line height 1.1, for both the terminal and the UI.
 
@@ -46,17 +45,12 @@ Mods the layout refers to by id. All of them use `"place": "none"`, so the layou
 | sidebar footer | `over9k-footer` |
 | tab bar | `over9k-tabs` |
 | pane header | `pane` |
-| status bar | `pipboy-status` |
-| panel: Files | `over9k-files` |
-| panel: Changes | `git-graph`, `over9k-changes` |
-| panel: Repos | `repos` |
 | panel: To-do | `over9k-todos` |
-| panel: Jira | `over9k-jira` |
 | panel: Prompts | `over9k-prompts` |
 
 The terminal context menu is `over9k-menu`.
 
-**These mods are not included in this folder.** Without them, the layout loads but those areas stay empty or fail. Install them from their own sources, or edit `layouts/Fallout.json` and replace each `"mod"` with one you have. The Repos, To-do, Jira and Prompts panels are the ones tied to one person's setup (Obsidian, Jira and a fixed repos folder). Remove their children from `panel-body` if you do not use them.
+**These mods are not included in this folder.** Without them, the layout loads but those areas stay empty or fail. Install them from their own sources, or edit `layouts/Fallout.json` and replace each `"mod"` with one you have. The To-do and Prompts panels are tied to one person's setup (Obsidian and a fixed repos folder). Remove their children from `panel-body` if you do not use them. The layout has no status bar, Files, Changes, Repos or Jira panel; add blocks for them in `Fallout.json` if you have mods for those.
 
 ## Using other people's mods
 
@@ -80,7 +74,7 @@ These rules were taken from how the mods in this setup are written. They have no
 ## Done when
 
 - Herdr lists "Fallout" under Settings > Look and the window switches to it without errors.
-- Sidebar, tab bar, panes with headers and the status bar are all visible.
+- Sidebar, tab bar and panes with headers are all visible.
 - Panes show the Vault-Tec background and a green focus border.
 - Switching theme in Settings changes colours, and the terminal text stays readable (minimum contrast 4.5).
 - The side panel opens at 368px and switches between its views.

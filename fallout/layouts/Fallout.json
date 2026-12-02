@@ -147,77 +147,13 @@
                 {
                   "id": "panel-body",
                   "type": "stack",
-                  "active": "files",
+                  "active": "todos",
                   "children": [
-                    {
-                      "id": "files",
-                      "type": "block",
-                      "content": {
-                        "mod": "over9k-files"
-                      }
-                    },
-                    {
-                      "id": "changes",
-                      "type": "column",
-                      "children": [
-                        {
-                          "id": "changes-graph",
-                          "type": "block",
-                          "size": {
-                            "weight": 1
-                          },
-                          "content": {
-                            "mod": "git-graph"
-                          }
-                        },
-                        {
-                          "id": "changes-stack",
-                          "type": "stack",
-                          "size": {
-                            "weight": 1
-                          },
-                          "active": "changes-main",
-                          "children": [
-                            {
-                              "id": "changes-main",
-                              "type": "block",
-                              "content": {
-                                "mod": "over9k-changes"
-                              }
-                            },
-                            {
-                              "id": "changes-details",
-                              "type": "block",
-                              "content": {
-                                "mod": "git-graph",
-                                "props": {
-                                  "role": "details"
-                                }
-                              }
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "id": "repos",
-                      "type": "block",
-                      "content": {
-                        "mod": "repos"
-                      }
-                    },
                     {
                       "id": "todos",
                       "type": "block",
                       "content": {
                         "mod": "over9k-todos"
-                      }
-                    },
-                    {
-                      "id": "jira",
-                      "type": "block",
-                      "content": {
-                        "mod": "over9k-jira"
                       }
                     },
                     {
@@ -232,16 +168,6 @@
               ]
             }
           ]
-        },
-        {
-          "id": "status",
-          "type": "block",
-          "size": {
-            "px": 28
-          },
-          "content": {
-            "mod": "pipboy-status"
-          }
         }
       ]
     }
