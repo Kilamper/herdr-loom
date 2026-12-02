@@ -1,0 +1,258 @@
+{
+  "id": "root",
+  "type": "row",
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ],
+  "background": "canvas",
+  "terminal_padding": [
+    16,
+    12
+  ],
+  "divider": {
+    "width": 2,
+    "color": "border"
+  },
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 268
+      },
+      "min": 44,
+      "max": 480,
+      "background": "chrome",
+      "resizable": false,
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "size": {
+            "px": 46
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "workspace-chrome"
+          }
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "content": {
+                "mod": "over9k"
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 90
+            }
+          ]
+        },
+        {
+          "id": "usage",
+          "type": "block",
+          "content": {
+            "mod": "over9k-usage"
+          },
+          "size": {
+            "px": 150
+          }
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "size": {
+            "px": 97
+          },
+          "content": {
+            "mod": "over9k-footer",
+            "props": {
+              "footer": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "size": {
+            "px": 42
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "over9k-tabs"
+          }
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "padding": 8,
+          "gap": 8,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 8,
+                  "radius": 0,
+                  "background": {
+                    "image": "backgrounds/vault-tec.png",
+                    "fit": "cover"
+                  },
+                  "lone": true,
+                  "border": {
+                    "width": 2,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 2,
+                    "color": "accent"
+                  },
+                  "header": {
+                    "content": {
+                      "mod": "pane"
+                    },
+                    "height": 30,
+                    "position": "top",
+                    "reveal": "always"
+                  }
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "hidden": true,
+              "size": {
+                "px": 368
+              },
+              "min": 280,
+              "max": 900,
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "active": "files",
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "over9k-files"
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "column",
+                      "children": [
+                        {
+                          "id": "changes-graph",
+                          "type": "block",
+                          "size": {
+                            "weight": 1
+                          },
+                          "content": {
+                            "mod": "git-graph"
+                          }
+                        },
+                        {
+                          "id": "changes-stack",
+                          "type": "stack",
+                          "size": {
+                            "weight": 1
+                          },
+                          "active": "changes-main",
+                          "children": [
+                            {
+                              "id": "changes-main",
+                              "type": "block",
+                              "content": {
+                                "mod": "over9k-changes"
+                              }
+                            },
+                            {
+                              "id": "changes-details",
+                              "type": "block",
+                              "content": {
+                                "mod": "git-graph",
+                                "props": {
+                                  "role": "details"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "repos",
+                      "type": "block",
+                      "content": {
+                        "mod": "repos"
+                      }
+                    },
+                    {
+                      "id": "todos",
+                      "type": "block",
+                      "content": {
+                        "mod": "over9k-todos"
+                      }
+                    },
+                    {
+                      "id": "jira",
+                      "type": "block",
+                      "content": {
+                        "mod": "over9k-jira"
+                      }
+                    },
+                    {
+                      "id": "prompts",
+                      "type": "block",
+                      "content": {
+                        "mod": "over9k-prompts"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "size": {
+            "px": 28
+          },
+          "content": {
+            "mod": "pipboy-status"
+          }
+        }
+      ]
+    }
+  ],
+  "theme": "pip-boy",
+  "font": "Share Tech Mono",
+  "font_size": 16,
+  "font_weight": 400,
+  "terminal_line_height": 1.1,
+  "preview": "layouts/Fallout.svg",
+  "ui_font": "Share Tech Mono",
+  "terminal_menu": "over9k-menu",
+  "terminal_opacity": 0.7
+}
